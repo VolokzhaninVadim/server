@@ -113,6 +113,7 @@ Deployment_Node(server, "Сервер Волокжанина Вадима", $tag
     Component(tor, "TOR", "TOR", "Проксирование web-запросов от сервера", $tags="tor")
     Component(portainer, "Portainer", "Portainer", "Управление Docker", $tags="portainer")
     Component(portainer_agent_proxy, "Portainer agent", "Portainer agent", "Агент Portainer", $tags="portainer")
+    Component(davmail, "DavMail", "DavMail", "POP/IMAP/SMTP/Caldav/Carddav/LDAP шлюз Exchange", $tags="davmail")
   }
 
   ' --- LXC: cloud ---
@@ -129,7 +130,6 @@ Deployment_Node(server, "Сервер Волокжанина Вадима", $tag
     Component(gitea, "Gitea", "Gitea", "Git-сервер с функцией зеркалирования репозиториев Github", $tags="gitea")
     Component(postgres_gitea, "Postgres Gitea ", "Postgres Gitea", "База данных для собственного git", $tags="postgres")
     Component(syncthing, "Syncthing", "Syncthing", "Синхронизация файлов между сервером и устройствами", $tags="syncthing")
-    Component(davmail, "DavMail", "DavMail", "POP/IMAP/SMTP/Caldav/Carddav/LDAP шлюз для перевода в Carddav и Caldav", $tags="davmail")
     Component(vaultwarden, "Vaultwarden", "Vaultwarden", "Хранилище паролей", $tags="vaultwarden")
     Component(portainer_agent_transfer, "Portainer agent", "Portainer agent", "Агент Portainer", $tags="portainer")
   }
