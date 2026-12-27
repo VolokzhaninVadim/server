@@ -41,12 +41,13 @@ exclude_patterns = [
 import os
 import shutil
 
-# PlantUML: use system plantuml if available, otherwise fallback to local jar
+# PlantUML: use system plantuml if available, otherwise fallback to jar
 _plantuml_path = shutil.which('plantuml')
+_jar_path = os.path.expanduser('~/.java/plantuml.jar')
 if _plantuml_path:
     plantuml = [_plantuml_path]
-elif os.path.exists('/home/volokzhanin/.java/plantuml.jar'):
-    plantuml = ['java', '-jar', '/home/volokzhanin/.java/plantuml.jar']
+elif os.path.exists(_jar_path):
+    plantuml = ['java', '-jar', _jar_path]
 else:
     # Fallback: try to find plantuml.jar in common locations
     plantuml = ['plantuml']
