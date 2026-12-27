@@ -38,16 +38,10 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Setup Java (for PlantUML)
-        uses: actions/setup-java@v4
-        with:
-          distribution: 'temurin'
-          java-version: '21'
-
-      - name: Download PlantUML
+      - name: Install PlantUML
         run: |
-          mkdir -p /tmp/plantuml
-          curl -L -o /tmp/plantuml/plantuml.jar https://github.com/plantuml/plantuml/releases/download/v1.2024.7/plantuml.jar
+          sudo apt-get update
+          sudo apt-get install -y plantuml
 
       - name: Build HTML
         run: |
