@@ -38,7 +38,18 @@ exclude_patterns = [
     'build/*'
 ]
 
-plantuml = ['java', '-jar', '/home/volokzhanin/.java/plantuml.jar']
+import os
+import shutil
+
+# PlantUML: use system plantuml if available, otherwise fallback to local jar
+_plantuml_path = shutil.which('plantuml')
+if _plantuml_path:
+    plantuml = [_plantuml_path]
+elif os.path.exists('/home/volokzhanin/.java/plantuml.jar'):
+    plantuml = ['java', '-jar', '/home/volokzhanin/.java/plantuml.jar']
+else:
+    # Fallback: try to find plantuml.jar in common locations
+    plantuml = ['plantuml']
 
 language = 'ru'
 
