@@ -46,7 +46,7 @@ jobs:
       - name: Build HTML
         run: |
           cd docs
-          sphinx-build -b html source _build/html -d _build/doctrees
+          sphinx-build -b html source _build/html -d _build/doctrees -v
 
       - name: Upload artifact
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
