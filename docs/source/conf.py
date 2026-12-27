@@ -63,6 +63,7 @@ html_sidebars = {
 html_theme = 'sphinx_rtd_theme'
 plantuml_output_format = 'svg_img'
 html_static_path = ['_static']
+html_extra_path = ['../_images']
 html_css_files = ['custom.css']
 markdown_uri_doc_suffix = ".html"
 pygments_style = 'sphinx'
