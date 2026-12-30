@@ -42,6 +42,7 @@ $CreateTag(immich, "Immich")
 $CreateTag(ollama, "Ollama")
 $CreateTag(basalt, "Basalt")
 $CreateTag(comfyui, "ComfyUI")
+$CreateTag(searxng, "SearXNG")
 $CreateTag(unbound, "Unbound")
 $CreateTag(raspberry_pi, "Raspberry Pi")
 $CreateTag(frendly_elec, "Frendly Elec")
@@ -161,6 +162,7 @@ Deployment_Node(server, "Сервер Волокжанина Вадима", $tag
     Component(basalt, "Basalt", "Basalt", "LLM-инференс (Qwen4-35B-A3B-STQ)", $tags="basalt")
     Component(ollama, "Ollama", "Ollama", "Эмбеддинги + быстрые модели", $tags="ollama")
     Component(comfyui, "ComfyUI", "ComfyUI", "Генерация изображений", $tags="comfyui")
+    Component(searxng, "SearXNG", "SearXNG", "Приватный поиск", $tags="searxng")
     Component(portainer_agent_ai, "Portainer agent", "Portainer agent", "Агент Portainer", $tags="portainer")
   }
 
