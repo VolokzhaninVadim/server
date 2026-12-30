@@ -20,7 +20,7 @@ title: Сервер до изменений
 flowchart TB
     subgraph HOME["Сервер умного дома (Raspberry Pi, 4 CPU, 8 GB RAM, 128 GB microSD)"]
         direction TB
-        VM1["smart-home (VM + Docker, GPU: нет)<br>Home Assistant · VSCode · Node-RED<br>Mosquitto · zigbee2mqtt · Homepage<br>Music Assistant · Postgres · Portainer agent"]
+        VM1["smart-home (VM + Docker, GPU: нет)<br>Home Assistant · VSCode · Node-RED<br>Mosquitto · zigbee2mqtt<br>Music Assistant · Postgres · Portainer agent"]
     end
 
     subgraph BKP["Сервер резервных копий (Frendly Elec, 4 CPU, 4 GB RAM, 32 GB microSD)"]
