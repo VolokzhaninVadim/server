@@ -56,3 +56,6 @@
 [submodule "repos/transfer/password_store"]
 	path = repos/transfer/password_store
 	url = git@github.com:VolokzhaninVadim/password_store.git
+[submodule "repos/ai/llm"]
+	path = repos/ai/llm
+	url = git@github.com:VolokzhaninVadim/ai.git
