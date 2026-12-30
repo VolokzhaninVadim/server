@@ -40,6 +40,8 @@ $CreateTag(portainer, "Docker Manager")
 $CreateTag(postgres, "Database")
 $CreateTag(immich, "Immich")
 $CreateTag(ollama, "Ollama")
+$CreateTag(basalt, "Basalt")
+$CreateTag(comfyui, "ComfyUI")
 $CreateTag(unbound, "Unbound")
 $CreateTag(raspberry_pi, "Raspberry Pi")
 $CreateTag(frendly_elec, "Frendly Elec")
@@ -153,11 +155,13 @@ Deployment_Node(server, "Сервер Волокжанина Вадима", $tag
     Component(portainer_agent_library, "Portainer agent", "Portainer agent", "Агент Portainer", $tags="portainer")
   }
 
-  ' --- LXC: llm (с пробросом GPU) ---
+  ' --- LXC: ai (с пробросом GPU) ---
   AddProperty("GPU", "NVIDIA passthrough")
-  Deployment_Node(llm, "Локальная LLM", "LXC", "Docker", $tags="ubuntu"){
-    Component(ollama, "Ollama", "Ollama", "Локальная LLM", $tags="ollama")
-    Component(portainer_agent_llm, "Portainer agent", "Portainer agent", "Агент Portainer", $tags="portainer")
+  Deployment_Node(ai, "AI стек", "LXC", "Docker", $tags="ubuntu"){
+    Component(basalt, "Basalt", "Basalt", "LLM-инференс (Qwen4-35B-A3B-STQ)", $tags="basalt")
+    Component(ollama, "Ollama", "Ollama", "Эмбеддинги + быстрые модели", $tags="ollama")
+    Component(comfyui, "ComfyUI", "ComfyUI", "Генерация изображений", $tags="comfyui")
+    Component(portainer_agent_ai, "Portainer agent", "Portainer agent", "Агент Portainer", $tags="portainer")
   }
 
   ' --- LXC: game (с пробросом GPU) ---
